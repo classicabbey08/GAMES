@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    gap: 30px;
+    justify-content:center;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    color:aqua;
+}
+section{
+    text-align: center;
+    margin: 100px;
+}
+body{
+    background-image: url(pexels-pixabay-163347.jpg);
+    /* background: url(pexels-pixabay-163347.jpg); */
+    background-size: cover;
+}
+p{
+    font-size: 30px;
+}
+form{
+    text-align: center;
+}
